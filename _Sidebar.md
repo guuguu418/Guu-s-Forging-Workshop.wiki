@@ -1,0 +1,9 @@
+一些菇仔的表情包和花原鰻<br>
+以後會新增雞球和文字菇<br>
+![647E2C43-2DED-482E-BC93-239D8FF7109E](https://github.com/user-attachments/assets/37c74f99-6047-41e8-bb5c-5e164b97a8da)
+![S__8880153](https://github.com/user-attachments/assets/fe1e088e-fc8d-44da-bb8d-31776f0bd14e)
+![S__8880151](https://github.com/user-attachments/assets/217bce41-c0b9-4b15-bba3-07db17e511f9)
+![F34B7A51-596D-4CA3-980C-F1C433940BDD](https://github.com/user-attachments/assets/0b095eeb-220b-4153-a70c-ed8533952514)
+![S__8560648](https://github.com/user-attachments/assets/719fb88b-77eb-46b3-a61d-26800f489f91)
+![S__8544303](https://github.com/user-attachments/assets/b6e9c18f-5d4a-400b-aa0b-d157f9a3531d)
+下載開在表情包的頁面
