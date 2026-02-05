@@ -2,7 +2,9 @@
 
 ***
 
-第一步，學會print
-Print可以在python裡輸出文字
-就像…
+第一步，學會print<br>
+Print可以在python裡輸出文字<br>
+就像…<br>
+```py
 Print(“hello”)
+
