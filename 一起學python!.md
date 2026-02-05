@@ -16,12 +16,19 @@ print(number)
 print("或")
 #---------------
 print(f"{number}")
+
+
 ```
 都可以<br>
 只是有個雷點<br>
 <details>
-<summary>點我</summary>
+<summary>點我看雷點</summary>
 
-你好
+如果這樣輸入:
+```py
+print("數字:{number}")
+number = 123456
+```
+他會爆!!!
 
 </details>
