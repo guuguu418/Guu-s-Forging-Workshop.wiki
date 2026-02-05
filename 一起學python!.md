@@ -50,7 +50,7 @@ input("輸入文字!")
 number = int(input("輸入數字"))
 ```
 才能.原因我放在下面的折疊頁中!
-
+<details>
 <summary>點我看原因</summary>
 
 因為如果直接用的話<br>
