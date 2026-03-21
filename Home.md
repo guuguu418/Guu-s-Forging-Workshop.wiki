@@ -7,3 +7,4 @@
 如果你看懂了，那你已經被同化了(夜神月計畫通)
 ![S__8880151](https://github.com/user-attachments/assets/ef01c5c7-30ec-47f5-b617-10eed958de2b)
 我94還沒做完啦!
+[前往新網站](ryan0418520-dot.github.io/guu_and_yuan.github.io/厲害一點的html開發/start.html)
